@@ -200,3 +200,110 @@ nav li.active a {
   line-height: 1.8;
   color: #6c757d;
 }
+/* Footer overall */
+.site-footer {
+  background: #f9f7fe; /* same as hero-about / light background */
+  color: #333; /* same text color as body */
+}
+
+/* Work Inquiry box - wider */
+/* Work Inquiry box - full width with padding */
+.work-inquiry {
+  background: #e6e0f8; /* subtle lavender/light purple */
+  border-radius: 15px;
+  display: block;
+  width: 100%; /* full width of container */
+  max-width: 100%; /* ensure it doesn’t exceed screen */
+  padding: 40px 50px; /* generous padding inside for aesthetics */
+  margin: 0 auto 40px auto; /* center horizontally and add bottom spacing */
+  text-align: center; /* center the heading and button */
+  box-sizing: border-box; /* include padding in width calculation */
+}
+
+.work-inquiry h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #2c3e50; /* dark text for contrast */
+}
+
+/* Footer button */
+.btn-footer {
+  background: #7c5cff; /* primary accent color */
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease;
+}
+
+.btn-footer:hover {
+  background: #6a4be0;
+  transform: translateY(-2px);
+}
+
+/* Footer email */
+.footer-email {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+.social-buttons .social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #e6e0f8; /* light purple, matches footer theme */
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.social-buttons .social-btn:hover {
+  background: #7c5cff; /* accent color */
+  transform: translateY(-3px);
+}
+
+.social-buttons .social-btn .social-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+@media (max-width: 768px) {
+  .social-buttons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+@media (max-width: 768px) {
+  .social-buttons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .social-buttons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .social-buttons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .work-inquiry {
+    padding: 30px 20px;
+  }
+}
