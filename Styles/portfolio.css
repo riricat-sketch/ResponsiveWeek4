@@ -93,3 +93,37 @@ nav li.active a {
     font-size: 18px;
   }
 }
+.project-description {
+  padding: 120px 60px;
+}
+
+.project-description h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 64px;
+}
+
+.project-description p {
+  font-size: 16px;
+  line-height: 30px;
+}
+
+.project-image {
+  background: #f9f7fe;
+  padding: 40px;
+}
+
+/* Outline button */
+
+.btn-branding-outline {
+  border: 1px solid #6c63ff;
+  color: #6c63ff;
+  font-size: 16px;
+  padding: 15px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-branding-outline:hover {
+  background: #6c63ff;
+  color: white;
+}
