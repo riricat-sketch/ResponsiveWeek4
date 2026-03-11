@@ -127,3 +127,76 @@ nav li.active a {
   background: #6c63ff;
   color: white;
 }
+/* Work page styling */
+.work-content {
+  padding: 40px 0;
+}
+
+/* Uniform project cards */
+.project-card {
+  background: #f9f7fe;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* keeps heading and description below image */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  height: 100%; /* fill column height */
+}
+
+.project-card img {
+  width: 100%;
+  height: 200px; /* same height for all project images */
+  object-fit: cover; /* crops without stretching */
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.project-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 16px;
+  color: #6c757d;
+  flex-shrink: 0; /* prevents collapsing */
+}
+
+/* Hover effect */
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive: full-width on small screens */
+@media (max-width: 768px) {
+  .work-content .col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .project-card {
+    margin-bottom: 30px;
+  }
+}
+.profile-image {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.about-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #6c757d;
+}
